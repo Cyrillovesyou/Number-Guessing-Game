@@ -37,7 +37,6 @@ body{
     border-radius: 4px;
     color: #fff;
     font-family: inherit;
-    /* transition: 0.3s ease-in-out; */
 }
 .container .btn:focus{
     transform: scale(0.98);
@@ -61,8 +60,6 @@ body{
     text-align: center;
     font-size: 1.3rem;
     margin: 1rem 0;
-    /* opacity: 0;
-    transform: translateY(-10px); */
 }
 .animate {
   animation: popIn 0.4s ease forwards;
